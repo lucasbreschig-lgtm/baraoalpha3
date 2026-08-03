@@ -1,0 +1,272 @@
+{
+  "source": "Calendario_Colecoes_e_Datas_Comemorativas.xlsx",
+  "year": 2026,
+  "collections": [
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 1,
+      "monthName": "Janeiro",
+      "activity": "Pesquisa de tendências\nLiquidação"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 2,
+      "monthName": "Fevereiro",
+      "activity": "Pesquisa de tendências\nLiquidação"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 3,
+      "monthName": "Março",
+      "activity": "Pesquisa de tendências"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 4,
+      "monthName": "Abril",
+      "activity": "Desfiles e feiras"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 5,
+      "monthName": "Maio",
+      "activity": "Desfiles e feiras\nProdução"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 6,
+      "monthName": "Junho",
+      "activity": "Desfiles e feiras\nProdução"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 7,
+      "monthName": "Julho",
+      "activity": "Produção"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 8,
+      "monthName": "Agosto",
+      "activity": "Lançamento\nDrop 1"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 9,
+      "monthName": "Setembro",
+      "activity": "Drop 2"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 10,
+      "monthName": "Outubro",
+      "activity": "Drop 3\nPico de vendas"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 11,
+      "monthName": "Novembro",
+      "activity": "Drop 4\nBlack Friday"
+    },
+    {
+      "collection": "Verão",
+      "year": 2026,
+      "month": 12,
+      "monthName": "Dezembro",
+      "activity": "Drop 5\nNatal"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 1,
+      "monthName": "Janeiro",
+      "activity": "Produção"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 2,
+      "monthName": "Fevereiro",
+      "activity": "Produção"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 3,
+      "monthName": "Março",
+      "activity": "Lançamento\nDrop 1"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 4,
+      "monthName": "Abril",
+      "activity": "Drop 2"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 5,
+      "monthName": "Maio",
+      "activity": "Drop 3\nPico de vendas"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 6,
+      "monthName": "Junho",
+      "activity": "Drop 4"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 7,
+      "monthName": "Julho",
+      "activity": "Pesquisa de tendências\nDrop 5"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 8,
+      "monthName": "Agosto",
+      "activity": "Liquidação\nPesquisa de tendências"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 9,
+      "monthName": "Setembro",
+      "activity": "Pesquisa de tendências"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 10,
+      "monthName": "Outubro",
+      "activity": "Desfiles e feiras"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 11,
+      "monthName": "Novembro",
+      "activity": "Desfiles e feiras\nProdução"
+    },
+    {
+      "collection": "Inverno",
+      "year": 2026,
+      "month": 12,
+      "monthName": "Dezembro",
+      "activity": "Desfiles e feiras\nProdução"
+    }
+  ],
+  "events": [
+    {
+      "name": "Ano-Novo",
+      "date": "2026-01-01"
+    },
+    {
+      "name": "Volta às aulas",
+      "date": "2026-02-02"
+    },
+    {
+      "name": "Carnaval",
+      "date": "2026-02-17"
+    },
+    {
+      "name": "Dia Internacional da Mulher",
+      "date": "2026-03-08"
+    },
+    {
+      "name": "Dia do Consumidor",
+      "date": "2026-03-15"
+    },
+    {
+      "name": "Páscoa",
+      "date": "2026-04-05"
+    },
+    {
+      "name": "Tiradentes",
+      "date": "2026-04-21"
+    },
+    {
+      "name": "Dia do Trabalho",
+      "date": "2026-05-01"
+    },
+    {
+      "name": "Dia das Mães",
+      "date": "2026-05-10"
+    },
+    {
+      "name": "Corpus Christi",
+      "date": "2026-06-04"
+    },
+    {
+      "name": "Dia dos Namorados",
+      "date": "2026-06-12"
+    },
+    {
+      "name": "Festas Juninas",
+      "date": "2026-06-24"
+    },
+    {
+      "name": "Dia dos Avós",
+      "date": "2026-07-26"
+    },
+    {
+      "name": "Dia dos Pais",
+      "date": "2026-08-09"
+    },
+    {
+      "name": "Independência do Brasil",
+      "date": "2026-09-07"
+    },
+    {
+      "name": "Dia do Cliente",
+      "date": "2026-09-15"
+    },
+    {
+      "name": "Dia das Crianças",
+      "date": "2026-10-12"
+    },
+    {
+      "name": "Nossa Senhora Aparecida",
+      "date": "2026-10-12"
+    },
+    {
+      "name": "Halloween",
+      "date": "2026-10-31"
+    },
+    {
+      "name": "Proclamação da República",
+      "date": "2026-11-15"
+    },
+    {
+      "name": "Consciência Negra",
+      "date": "2026-11-20"
+    },
+    {
+      "name": "Black Friday",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "Natal",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Réveillon",
+      "date": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Barão Alpha Gestão Comercial — Executivo",
+  "short_name": "Barão Alpha",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#0b1626",
+  "icons": [
+    {
+      "src": "assets/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
